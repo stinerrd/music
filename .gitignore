@@ -1,0 +1,55 @@
+# Временные файлы
+scratchpad/
+*.tmp
+*~
+
+# Системное
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Аудио
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.mid
+*.midi
+
+# Видео
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.MP4
+*.MOV
+*.LRV
+*.THM
+
+# Проекты DAW и монтажа, их кэши
+*.als
+*.flp
+*.logicx
+*.rpp
+*.rpp-bak
+*.cpr
+*.ptx
+*.aup3
+*.kdenlive
+*.drp
+*.prproj
+Backup/
+Samples/
+peaks/
+*.reapeaks
