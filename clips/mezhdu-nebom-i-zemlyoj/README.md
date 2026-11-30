@@ -25,6 +25,7 @@
 - [lyrics.md](lyrics.md) — текст на обоих языках.
 - [lyrics-variants.md](lyrics-variants.md) — все версии изменённых частей текста.
 - [concept.md](concept.md) — концепция клипа и план осенних съёмок.
+- [shot-list.md](shot-list.md) — список сцен для съёмки по местам.
 
 ## Следующие шаги
 
