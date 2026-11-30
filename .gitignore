@@ -25,6 +25,15 @@ desktop.ini
 *.opus
 *.mid
 *.midi
+*.WAV
+*.AIF
+*.AIFF
+*.FLAC
+*.MP3
+*.M4A
+*.AAC
+*.OGG
+*.OPUS
 
 # Видео
 *.mp4
